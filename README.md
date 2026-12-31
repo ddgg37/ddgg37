@@ -2,7 +2,6 @@
 
 <img src="profgor.jpg" width="180" />
 
----
 
 ## 💼 About Me
 
@@ -14,7 +13,7 @@ I am an **IT & Technology Professional with a strong background in Backend Devel
 
   I consider myself a team player who is dynamic, proactive, and reliable. I thrive in environments that encourage problem-solving, innovation, and continuous improvement. Whether assisting either senior management or supporting end users with day-to-day technical challenges, I approach every interaction with professionalism, empathy, and a commitment to delivering high-quality results.
 
----
+
 
 ## 🛠️ Technical Skills
 
