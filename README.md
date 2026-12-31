@@ -6,7 +6,7 @@
 
 ## 💼 About Me
 
-I am an **IT & Technology Professional with a strong background in Software Development,** seeking an opportunity to contribute to a company where dedication, expertise, and continuous learning are valued. My goal is to keep expanding my professional capabilities while delivering value to both internal teams and customers.
+I am an **IT & Technology Professional with a strong background in Backend Development,** seeking an opportunity to contribute to a company where dedication, expertise, and continuous learning are valued. My goal is to keep expanding my professional capabilities while delivering value to both internal teams and customers.
 
   After thirteen years of experience in Back-End development — specialising in Java, Spring framework, SQL, and containerised environments — I made a deliberate career transition to expand my technical growth and move towards more customer-focused roles. This shift has allowed me to combine my strong technical foundation with my enthusiasm for collaboration, communication, and service excellence.
 
